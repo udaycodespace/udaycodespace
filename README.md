@@ -19,11 +19,15 @@
 
 ---
 
+## About Me
+
 <p align="center">
   <img src="./assets/about-me.svg" alt="About Uday: builds full-stack applications and AI-powered solutions using Microsoft technologies. Focus on Agentic AI, Azure AI Foundry, Cloud Engineering, Full-Stack Development and Open Source. Learn by building, understand by experimenting, improve by solving problems." width="100%" />
 </p>
 
 ---
+
+## How I Work
 
 I don't start by writing code right away. First I understand the problem, then I explore options, build one, and test it. If it fails, I debug and try again. Once it works, I deliver it and use feedback to improve the next version.
 
@@ -52,6 +56,8 @@ I don't start by writing code right away. First I understand the problem, then I
 </div>
 
 ---
+
+## My Open Source Journey
 
 <p align="center">
   <img src="./assets/open-source-journey.svg" alt="Open-source journey: Google Code-in 2018 with 6 tasks, then 2026 with 65 merged PRs across 14 repositories in GSSoC, and project admin of LearnHub in ECSoC" width="100%" />
