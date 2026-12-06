@@ -114,22 +114,14 @@ sequenceDiagram
 
 ---
 
-## Open source 💡
-
-My open-source journey started with Google Code-in in 2018, where I completed 6 tasks and received a certificate and an official Google T-shirt.
-
-I took a break after that and returned in 2026. This time, I worked on independent projects, contributed to different repositories, and helped manage an open-source project.
-
-### Milestones 🏁
-
 <p align="center">
-  <img src="./assets/open-source-journey.svg" alt="Open-source journey: Google Code-in 2018 with 6 tasks, a break from 2019 to 2025, then 2026 with 65 merged PRs across 14 repositories in GSSoC, and project admin of LearnHub in ECSoC" width="100%" />
+  <img src="./assets/open-source-journey.svg" alt="Open-source journey: Google Code-in 2018 with 6 tasks, then 2026 with 65 merged PRs across 14 repositories in GSSoC, and project admin of LearnHub in ECSoC" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://codein.withgoogle.com/archive/2018/"><img src="https://img.shields.io/badge/CODE--IN_2018-VIEW_ARCHIVE-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
-  <a href="https://gssoc.girlscript.org/profile/75978a65-aabb-4e38-a236-166f5a60c8be"><img src="https://img.shields.io/badge/GSSoC_2026-VIEW_PROFILE-EC4899?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.summerofcode.xyz/profile/project-admin/udaycodespace"><img src="https://img.shields.io/badge/ECSoC_2026-VIEW_PROFILE-10B981?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://codein.withgoogle.com/archive/2018/">Code-in archive ↗</a> ·
+  <a href="https://gssoc.girlscript.org/profile/75978a65-aabb-4e38-a236-166f5a60c8be">GSSoC profile ↗</a> ·
+  <a href="https://www.summerofcode.xyz/profile/project-admin/udaycodespace">ECSoC profile ↗</a>
 </p>
 
 ---
