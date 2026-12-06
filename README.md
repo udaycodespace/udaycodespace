@@ -25,34 +25,11 @@
 
 ---
 
-## How I work 🔁
-
 I don't start by writing code right away. First I understand the problem, then I explore options, build one, and test it. If it fails, I debug and try again. Once it works, I deliver it and use feedback to improve the next version.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','actorBkg':'#DBEAFE','actorBorder':'#2563EB','actorTextColor':'#1E3A8A','signalColor':'#475569','noteBkgColor':'#DCFCE7','noteBorderColor':'#16A34A','noteTextColor':'#14532D'}}}%%
-sequenceDiagram
-    actor Me
-    participant P as Problem
-    participant C as Code
-    participant T as Tests
-    participant U as Users
-
-    Me->>P: Understand it
-    Me->>P: Explore options
-    loop Until tests pass
-        Me->>C: Build
-        C->>T: Run tests
-        alt Needs work
-            T-->>Me: Failing, debug
-        else Ready
-            T-->>Me: Passing
-        end
-    end
-    Me->>U: Deliver
-    U-->>Me: Feedback
-    Note over Me,U: Feedback shapes the next version
-```
+<p align="center">
+  <img src="./assets/how-i-work.svg" alt="How I work, step by step: understand the problem, explore options, then loop: build, run tests, debug if failing until passing. Then deliver to users, and their feedback shapes the next version." width="100%" />
+</p>
 
 ---
 
