@@ -1,17 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:5B2EFF&height=200&section=header&text=SOMAPURAM%20UDAY&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%C2%B7%20Open%20Source%20Contributor%20%C2%B7%20Azure%20Engineering&descAlignY=55&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10203a,100:1a56db&height=200&section=header&text=SOMAPURAM%20UDAY&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%C2%B7%20Open%20Source%20Contributor%20%C2%B7%20Azure%20Engineering&descAlignY=55&descSize=17" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=I+build+things+to+learn+how+they+work;Full-Stack+Development;Building+with+Microsoft+Azure;Learning+through+Open+Source;Build.+Test.+Learn.+Repeat." alt="Typing SVG" />
-
-<br>
-
-<p>
-  <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-ACTIVE-00C896?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/AZURE-CLOUD-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/AGENTIC_AI-EC4899?style=for-the-badge" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=1a56db&center=true&vCenter=true&width=750&lines=I+build+things+to+learn+how+they+work;Learning+through+Open+Source;Build.+Test.+Learn.+Repeat." alt="I build things to learn how they work. Learning through open source. Build, test, learn, repeat." />
 
 </div>
 
@@ -22,7 +13,7 @@
 ## About Me
 
 <p align="center">
-  <img src="./assets/about-me.svg" alt="About Uday: builds full-stack applications and AI-powered solutions using Microsoft technologies. Focus on Agentic AI, Azure AI Foundry, Cloud Engineering, Full-Stack Development and Open Source. Learn by building, understand by experimenting, improve by solving problems." width="100%" />
+  <img src="./assets/ab3ut-m3.svg" alt="About Uday: builds full-stack applications and AI-powered solutions using Microsoft technologies. Focus on Agentic AI, Azure AI Foundry, Cloud Engineering, Full-Stack Development and Open Source. Learn by building, understand by experimenting, improve by solving problems." width="100%" />
 </p>
 
 ---
@@ -32,7 +23,7 @@
 I don't start by writing code right away. First I understand the problem, then I explore options, build one, and test it. If it fails, I debug and try again. Once it works, I deliver it and use feedback to improve the next version.
 
 <p align="center">
-  <img src="./assets/how-i-work.svg" alt="How I work, step by step: understand the problem, explore options, then loop: build, run tests, debug if failing until passing. Then deliver to users, and their feedback shapes the next version." width="100%" />
+  <img src="./assets/how_i_work.svg" alt="How I work, step by step: understand the problem, explore options, then loop: build, run tests, debug if failing until passing. Then deliver to users, and their feedback shapes the next version." width="100%" />
 </p>
 
 ---
@@ -60,7 +51,7 @@ I don't start by writing code right away. First I understand the problem, then I
 ## My Open Source Journey
 
 <p align="center">
-  <img src="./assets/open-source-journey.svg" alt="Open-source journey: Google Code-in 2018 with 6 tasks, then 2026 with 65 merged PRs across 14 repositories in GSSoC, and project admin of LearnHub in ECSoC" width="100%" />
+  <img src="./assets/oss_journey.svg" alt="Open-source journey: Google Code-in 2018 with 6 tasks, then 2026 with 65 merged PRs across 14 repositories in GSSoC, and project admin of LearnHub in ECSoC" width="100%" />
 </p>
 
 <p align="center">
@@ -200,6 +191,6 @@ Interested in **Agentic AI, Azure, full-stack development, or open source?** Fee
 
 <sub>Always building. Always learning. Never the final version.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:5B2EFF&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10203a,100:1a56db&height=100&section=footer" width="100%" />
 
 </div>
