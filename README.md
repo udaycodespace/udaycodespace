@@ -17,49 +17,11 @@
 
 <br>
 
-## About me 🙋‍♂️
+---
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-I build **full-stack applications and AI-powered solutions** using Microsoft technologies.
-
-My current focus is **Agentic AI, Azure AI Foundry, and cloud engineering**. I'm exploring how AI agents use models, tools, and workflows to solve practical problems.
-
-I also contribute to open source and enjoy working across the stack, from application code to cloud services.
-
-**My approach:** Learn by building. Understand by experimenting. Improve by solving problems.
-
-</td>
-
-<td width="40%" valign="top">
-
-<pre>
-$ whoami
-
-UDAY
-
-$ cat focus.txt
-
-Agentic AI
-Azure AI Foundry
-Cloud Engineering
-Full-Stack Development
-Open Source
-
-$ cat mindset.txt
-
-Build > Experiment > Improve
-
-$ echo $STATUS
-
-EXPLORING WHAT'S NEXT
-</pre>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/about-me.svg" alt="About Uday: builds full-stack applications and AI-powered solutions using Microsoft technologies. Focus on Agentic AI, Azure AI Foundry, Cloud Engineering, Full-Stack Development and Open Source. Learn by building, understand by experimenting, improve by solving problems." width="100%" />
+</p>
 
 ---
 
